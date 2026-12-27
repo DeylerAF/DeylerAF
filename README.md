@@ -1,28 +1,24 @@
-Hi, my name is Deyler Alvarez Fernández.
+# Deyler Alvarez Fernández
 
-Proficient Full-Stack web developer with a strong foundation in HTML, CSS, JavaScript, PHP, and Python, with over 3 years of hands-on experience in web development using CMS, frameworks and libraries, design patterns, and database management. My passion lies in innovation, staying at the forefront of industry trends, and consistently delivering successful projects.
+**Full-Stack Software Engineer | Agentic Engineering | .NET, Rust, React**
 
-I am actively seeking opportunities to contribute my expertise to web development projects and thrive in a dynamic team. Let's connect and explore new possibilities together.
+I build complete products, from the data model to the screen people use. I decide what gets built, design the system, split the work among AI agents, and answer for the quality through tests, reviews and automated checks.
 
-I specialize in:
+## What I'm building
 
-• Front-End Development: Experienced in crafting pixel-perfect front-end solutions that precisely match UX designs, utilizing modern front-end languages and frameworks.
+- [Taskel](https://github.com/DeylerAF/taskel): an open-source alternative to Jira, with time tracking, a client ticket portal and an MCP server so a team can run it from Claude. Rust, PostgreSQL, Next.js and Tauri.
+- Atrio: a desktop for Arch Linux, from the shell to the office programs, mostly in Rust. Private for now.
+- Fragua: a small AI software factory that takes a task and drives AI agents until there is a reviewed pull request. Rust. Private for now.
+- factura-cr: an electronic invoicing core and point of sale for Costa Rica. Rust and PostgreSQL. Private for now.
 
-• Responsive Design: Experienced in creating web applications with responsive design principles, ensuring a seamless user experience across a wide range of devices and screen sizes.
+## Day job
 
-• UI/UX Design: Proficient in UI/UX design, with a focus on crafting visually appealing and intuitive user interfaces that enhance the overall user experience, resulting in engaging and user-friendly web applications.
+Full-Stack Developer at Quercu, building enterprise logistics software with C#, ASP.NET Core, the ABP Framework, SQL Server and Oracle.
 
-• Back-End Development: Proficient in designing and developing robust and efficient back-end systems that power web applications and creating integrated APIs, leveraging the latest back-end languages and frameworks.
+## Stack
 
-• Server Management and Deployment: Experienced in efficient server management and deployment, ensuring web applications are hosted and scaled seamlessly, whether it's on traditional servers or cloud platforms.
+C#, Rust, TypeScript, ASP.NET Core, ABP, EF Core, React, Next.js, Tauri, PostgreSQL, SQL Server, Docker, Linux
 
-• Performance Optimization and SEO: Proficient in performance optimization techniques, enhancing web applications for faster load times and improved user experiences, while also implementing SEO best practices to boost search engine visibility and rankings.
+## Find me
 
-Look at my portfolio:  https://deyleraf.dev/
-
-Look at my LinkedIn:  https://www.linkedin.com/in/deyleraf/
-
-<!---
-DeylerAF/DeylerAF is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[deyleraf.dev](https://deyleraf.dev/) | [LinkedIn](https://www.linkedin.com/in/deyleraf/)
