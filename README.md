@@ -11,13 +11,13 @@ I build complete products, from the data model to the screen people use. I decid
 - Fragua: a small AI software factory that takes a task and drives AI agents until there is a reviewed pull request. Rust. Private for now.
 - factura-cr: an electronic invoicing core and point of sale for Costa Rica. Rust and PostgreSQL. Private for now.
 
-## Day job
+## Client work
 
-Full-Stack Developer at Quercu, building enterprise logistics software with C#, ASP.NET Core, the ABP Framework, SQL Server and Oracle.
+Independent full-stack developer providing professional services to Quercu. Currently full time on a digital transformation program for two companies, covering logistics, finance and credit, the service workshop, legal, sales, human resources, a customer portal and internal process improvement. I'm the main developer responsible for logistics and contribute to the other areas. Built with C#, ASP.NET Core, the ABP Framework, SQL Server and Oracle, running on Azure.
 
 ## Stack
 
-C#, Rust, TypeScript, ASP.NET Core, ABP, EF Core, React, Next.js, Tauri, PostgreSQL, SQL Server, Docker, Linux
+C#, Rust, TypeScript, ASP.NET Core, ABP, EF Core, React, Next.js, Tauri, PostgreSQL, SQL Server, Azure, AWS, Google Cloud, Docker, Linux
 
 ## Find me
 
